@@ -2,7 +2,7 @@ import React from 'react';
 
 const About = () => {
   return (
-    <div style={{ display: 'flex', flexWrap: 'wrap', padding: '4rem', alignItems: 'center', justifyContent: 'center' }}>
+    <div style={{ display: 'flex', flexWrap: 'wrap', padding: '3rem', alignItems: 'center', justifyContent: 'center' }}>
       <div style={{ flex: '1 1 400px', paddingRight: '2rem' }}>
         <h2 style={{ color: '#d63384' }}>About Priyanka Beauty Parlour</h2>
         <p style={{ lineHeight: '1.8', fontSize: '1.1rem', color: '#555' }}>
