@@ -11,3 +11,14 @@ body, html{
   display: flex;
   flex-direction: column;
 } */
+
+.cnt-btn{
+  border: 1px solid transparent ;
+}
+
+.cnt-btn:hover {
+  background-color: rgb(241, 210, 215);
+  color: black;
+  font-weight: bold;
+  border: 1px solid black;
+}

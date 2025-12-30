@@ -58,7 +58,7 @@ const Navbar = () => {
                 <Link className="nav-link px-1 text-dark" to="/about">About </Link>
               </li>
               <li className="nav-item">
-                <Link className="nav-link btn btn-sm btn-outline-dark px-3 ms-1" to="/contact" style={{borderRadius: '20px'}}>Contact</Link>
+                <Link className="nav-link px-3 ms-1 cnt-btn" to="/contact" style={{borderRadius: '20px'}}>Contact</Link>
               </li>
             </ul>
           </div>
